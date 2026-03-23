@@ -1,0 +1,9 @@
+{
+  "name": "tcl",
+  "description": "Tcl 8.6 language plugin with patterns, idioms, gotchas, and reference for writing correct and performant Tcl code",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jared Williams"
+  },
+  "keywords": ["tcl", "tcl8.6", "scripting", "cloverleaf"]
+}

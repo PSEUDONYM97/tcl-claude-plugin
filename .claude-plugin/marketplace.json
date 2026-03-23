@@ -1,0 +1,14 @@
+{
+  "name": "tcl-plugin",
+  "description": "Tcl 8.6 language plugin for Claude Code with patterns, idioms, gotchas, and comprehensive reference",
+  "owner": {
+    "name": "Jared Williams"
+  },
+  "plugins": [
+    {
+      "name": "tcl",
+      "source": "./",
+      "description": "Tcl 8.6 language skills covering fundamentals, strings, collections, I/O, error handling, OO, idioms, and performance"
+    }
+  ]
+}
